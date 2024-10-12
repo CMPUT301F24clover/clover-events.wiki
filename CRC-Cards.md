@@ -1,6 +1,6 @@
 Welcome to the clover-events wiki!
-Organizer
 
+Organizer
 | Responsibilities                                           |     Collaborators        |
 |                        :---:                               |            :---:         |
 |In charge of selecting random entrants from pooling system  |Profile                   |
