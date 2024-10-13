@@ -52,3 +52,11 @@ Welcome to the clover-events wiki!
 |                        :---:                               |            :---:         |
 | Store email, profile picture, username, phone number (optional), password, and device ID (Geo-location) | Administrator            |
 | Record the role type assigned to a user (entrant, organizer, administrator) |  
+
+## Lottery
+| Responsibilities                                           | Collaborators            |
+|                        :---:                               |            :---:         |
+| Select random participants from a pool of individuals who sign up for an event     | WaitingList             |
+|                                                            | Event                  |
+|                                                            | Notification                 |
+
