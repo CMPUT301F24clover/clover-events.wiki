@@ -1,26 +1,26 @@
 Welcome to the clover-events wiki!
 
-Organizer
+## Organizer
 | Responsibilities                                           |     Collaborators        |
 |                        :---:                               |            :---:         |
 |In charge of selecting random entrants from pooling system  |Profile                   |
 |In charge of uploading pictures/posters of events           |QR codes                  |
 |In charge of creating and uploading event details           |Event                     |
 
-QR Code
+## QR Code
 | Responsibilities                                           |     Collaborators        |
 |                        :---:                               |            :---:         |
 |Create QR codes for events                                  |Organizer                 |
 |Have a scanning feature           |QR codes                 |Entrant                   |
 |Keep track of all codes and which one each belongs to       |                          |
 
-Administrator
+## Administrator
 | Responsibilities                                           | Collaborators            |
 |                        :---:                               |            :---:         |
 | In charge of making sure posts align with policies (Events, Profiles) |Event          |
 |                                                            |Profile                  |
 
-Notifications
+## Notifications
 | Responsibilities                                           | Collaborators            |
 |                        :---:                               |            :---:         |
 | Send notifications to people who won the event lottery and those who didn’t | Entrant                 |
@@ -28,26 +28,26 @@ Notifications
 |                                                            | Event                    |
 |                                                            | Profile                  |
 
-Event
+## Event
 | Responsibilities                                           | Collaborators            |
 |                        :---:                               |            :---:         |
 | Notify participants if they have been selected or not      | WaitingList             |
 | Keep track of event lifespan, location, registration date, fee, event size, and generated QR code | QR Code                  |
 | Add entrants to the waiting list                           | Organizer                 |
 
-WaitingList
+## WaitingList
 | Responsibilities                                           | Collaborators            |
 |                        :---:                               |            :---:         |
 | Keep track of entrants who have shown interest in the event| Event                    |
 | Randomly sample entrants when the organizer requests it    | Entrant                  |
 
-Entrant
+## Entrant
 | Responsibilities                                           | Collaborators            |
 |                        :---:                               |            :---:         |
 | Keep track of the events registered                        | Event                    |
 |                                                            | Profile                  |
 
-Profile
+## Profile
 | Responsibilities                                           | Collaborators            |
 |                        :---:                               |            :---:         |
 | Store email, profile picture, username, phone number (optional), password, and device ID (Geo-location) | Administrator            |
