@@ -8,7 +8,8 @@
 - [View screen descriptions](https://www.figma.com/design/RHugo54kxsB6ioC5tIfeYe/Cmput-301?node-id=194-404)
 
 ## Screen Descriptions
-![Screen Description](https://github.com/user-attachments/assets/4d53bdd5-4df6-4f05-bec8-520596258c31)
+![Screen Descriptions](https://github.com/user-attachments/assets/8d32a4bd-015a-4b72-bf73-a5d91c36a2cd)
+
 
 
 
