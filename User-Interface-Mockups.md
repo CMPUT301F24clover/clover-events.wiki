@@ -2,7 +2,7 @@
 - [View use case flow](https://www.figma.com/design/RHugo54kxsB6ioC5tIfeYe/Cmput-301?node-id=110-145)
 
 ## Use Case Flow
-![Use Case Flow](https://github.com/user-attachments/assets/0c1da34d-40c1-440b-931a-d726c2119b24)
+![Case Flow Diagram](https://github.com/user-attachments/assets/53e0e7a9-7ead-486c-87a6-0d2c16710f73)
 
 ## Direct Link to Screen Descriptions
 - [View screen descriptions](https://www.figma.com/design/RHugo54kxsB6ioC5tIfeYe/Cmput-301?node-id=194-404)
